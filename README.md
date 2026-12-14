@@ -16,8 +16,4 @@ Collection uses batches of 48 loaded units with four workers and eight-second su
 
 This initial release covers loaded units, not every installed unit file. Dependency view is a direct relationship list, not a recursive tree. No boot critical-path analysis, direct cgroup traversal, or dedicated socket/timer detail screens yet; available properties appear in the detail panel. History is in-memory only. Live systemd and interactive terminal validation should be performed on the target machine.
 
-## Readability release
 
-Responsive columns at 45, 80 and 110 terminal columns; minimum height 16. Numeric fields align right, long values use a truncation marker, and details wrap. Selected rows use reverse video. Source control flow expanded into conventional Python blocks.
-
-Run `python3 main.py --self-test`. Live systemd and terminal appearance require local validation.
